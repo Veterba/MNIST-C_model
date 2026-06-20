@@ -1,0 +1,5 @@
+mnist
+*.o
+*.out
+*-ubyte
+*.gz
